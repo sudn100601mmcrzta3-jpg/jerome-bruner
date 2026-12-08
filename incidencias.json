@@ -1,0 +1,32 @@
+{
+  "escuela": {
+    "nombre": "Colegio Jerome Bruner",
+    "claveCCT": "15PPR0000X",
+    "direccion": "Av. Principal s/n, Cuautitlán, Estado de México",
+    "telefono": "55 0000 0000",
+    "correo": "contacto@jeromebruner.edu.mx",
+    "horario": "Lunes a Viernes, 07:00 - 15:00 hrs"
+  },
+  "incidencias": [
+    {
+      "folio": "INC-2026-001",
+      "tipo": "Infraestructura",
+      "zona": "Edificio B",
+      "descripcion": "Techo dañado con filtraciones de agua en temporada de lluvias.",
+      "fecha": "12/04/2026",
+      "estado": "En revisión",
+      "anonimo": true,
+      "foto": ""
+    },
+    {
+      "folio": "INC-2026-002",
+      "tipo": "Limpieza",
+      "zona": "Baños",
+      "descripcion": "Fuga de agua y falta de insumos en lavabos.",
+      "fecha": "13/04/2026",
+      "estado": "Registrado",
+      "anonimo": false,
+      "foto": ""
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar - Incidencias Escuela</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="icono-ubicacion"></span>
+            <h1>Incidencias Escuela</h1>
+        </div>
+        <nav>
+            <a href="index.html">Volver al inicio</a>
+            <a href="mapa.html">Mapa de Zonas</a>
+            <a href="consultar.html">Consultar</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="detalle.html">Estado</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <aside>
+            <h3>Accesos Rápidos</h3>
+            <ul>
+                <li><a href="mapa.html"> Ver Mapa de Zonas</a></li>
+                <li><a href="consultar.html"> Consultar Incidencias</a></li>
+                <li><a href="#" data-abrir-escuela> Datos de la Escuela</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Registrar Nueva Incidencia</h2>
+            <form id="formReporte" action="detalle.html" method="GET">
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de incidencia:</label>
+                    <select id="tipo" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="infraestructura">Infraestructura</option>
+                        <option value="seguridad">Seguridad</option>
+                        <option value="limpieza">Limpieza</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="zona">Zona de la escuela:</label>
+                    <select id="zona" required>
+                        <option value="">Selecciona una zona</option>
+                        <option value="edificio-a">Edificio A</option>
+                        <option value="edificio-b">Edificio B</option>
+                        <option value="baños">Baños</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción detallada:</label>
+                    <textarea id="descripcion" rows="4" placeholder="Explica claramente lo sucedido..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="foto">Adjuntar evidencia fotográfica:</label>
+                    <input type="file" id="foto" accept="image/*">
+                    <small class="help-text">Sube una foto clara del problema (opcional).</small>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="anonimo">
+                    <label for="anonimo" class="checkbox-label">Reportar de forma anónima (tu información personal no será mostrada)</label>
+                </div>
+
+                <button type="submit" class="btn primary">Enviar Reporte</button>
+            </form>
+        </main>
+    </div>
+
+    <div id="modalEscuela" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="esc-nombre">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="esc-nombre">Colegio Jerome Bruner</h3>
+                <button type="button" class="modal-close" data-cerrar-escuela aria-label="Cerrar">✕</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Clave CCT:</strong> <span id="esc-cct">15PPR0000X</span></p>
+                <p><strong>Dirección:</strong> <span id="esc-direccion">Av. Principal s/n, Cuautitlán, Estado de México</span></p>
+                <p><strong>Teléfono:</strong> <span id="esc-telefono">55 0000 0000</span></p>
+                <p><strong>Correo:</strong> <span id="esc-correo">contacto@jeromebruner.edu.mx</span></p>
+                <p><strong>Horario de atención:</strong> <span id="esc-horario">Lunes a Viernes, 07:00 - 15:00 hrs</span></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn primary" data-cerrar-escuela>Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Incidencias Escuela - Sistema de Gestión Escolar. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>

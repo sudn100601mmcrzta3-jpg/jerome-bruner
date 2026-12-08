@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estado del Reporte - Incidencias Escuela</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="icono-ubicacion"></span>
+            <h1>Incidencias Escuela</h1>
+        </div>
+        <nav>
+            <a href="index.html">Volver al inicio</a>
+            <a href="mapa.html">Mapa de Zonas</a>
+            <a href="consultar.html">Consultar</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="detalle.html">Estado</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <aside>
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="consultar.html">Volver a Consultas</a></li>
+                <li><a href="mapa.html">Ver Mapa</a></li>
+                <li><a href="#" data-abrir-escuela>Datos de la Escuela</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Estado del Reporte</h2>
+            <div class="detail-card">
+                <div id="detalleImagenBox" class="detail-image-box">📷 [Evidencia Fotográfica]</div>
+                <div class="detail-info">
+                    <h3 id="detalleFolio">Folio: INC-2026-0048</h3>
+                    <p><strong>Categoría:</strong> <span id="detalleCategoria">Infraestructura</span></p>
+                    <p><strong>Zona:</strong> <span id="detalleZona">Edificio B</span></p>
+                    <p><strong>Descripción:</strong> <span id="detalleDescripcion">Techo dañado con filtraciones de agua en temporada de lluvias.</span></p>
+                    <p><strong>Reportado por:</strong> <span id="detalleReportado" class="badge-anon">Anónimo / Protegido</span></p>
+                </div>
+            </div>
+
+            <div class="timeline-container">
+                <h4>Seguimiento del Caso</h4>
+                <div class="timeline-steps">
+                    <div class="step completed">
+                        <span class="circle">✓</span>
+                        <span class="label">Registrado</span>
+                    </div>
+                    <div class="step active">
+                        <span class="circle">●</span>
+                        <span class="label">En revisión</span>
+                    </div>
+                    <div class="step">
+                        <span class="circle">○</span>
+                        <span class="label">Solucionado</span>
+                    </div>
+                </div>
+            </div>
+
+            <a href="consultar.html" class="btn secondary">← Volver a Consultas</a>
+        </main>
+    </div>
+
+    <div id="modalEscuela" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="esc-nombre">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="esc-nombre">Colegio Jerome Bruner</h3>
+                <button type="button" class="modal-close" data-cerrar-escuela aria-label="Cerrar">✕</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Clave CCT:</strong> <span id="esc-cct">15PPR0000X</span></p>
+                <p><strong>Dirección:</strong> <span id="esc-direccion">Av. Principal s/n, Cuautitlán, Estado de México</span></p>
+                <p><strong>Teléfono:</strong> <span id="esc-telefono">55 0000 0000</span></p>
+                <p><strong>Correo:</strong> <span id="esc-correo">contacto@jeromebruner.edu.mx</span></p>
+                <p><strong>Horario de atención:</strong> <span id="esc-horario">Lunes a Viernes, 07:00 - 15:00 hrs</span></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn primary" data-cerrar-escuela>Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Incidencias Escuela - Sistema de Gestión Escolar. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>

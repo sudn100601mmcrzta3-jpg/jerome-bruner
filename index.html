@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Incidencias Escuela</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="icono-ubicacion"></span>
+            <h1>Incidencias Escuela</h1>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="mapa.html">Mapa de Zonas</a>
+            <a href="consultar.html">Consultar</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="detalle.html">Estado</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <aside>
+            <h3>Accesos Rápidos</h3>
+            <ul>
+                <li><a href="index.html"> Acceso / Login</a></li>
+                <li><a href="reportar.html"> Registrar Incidencia</a></li>
+                <li><a href="consultar.html"> Consultar Incidencias</a></li>
+                <li><a href="mapa.html"> Ver Mapa de Zonas</a></li>
+                <li><a href="#" data-abrir-escuela> Datos de la Escuela</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <section class="login-card">
+                <h2>Bienvenido a Incidencias Escuela</h2>
+                <p class="login-subtitle">Ingresa con tu cuenta institucional Jerome Bruner</p>
+                <p class="login-subtitle">Iniciamos el primer ciclo en el 2014 y nosotros hablamos atraves de los Valores, la Misiòn y la Visiòn</p>
+                <p class="login-subtitle">Nuestro trabajo esta basado en todo momento en los valores que nos identifican como la mejor opiciòn para el òptimo desarrollo de sus hijos.</p>
+
+                <form action="inicio.html" method="GET">
+                    <div class="form-group">
+                        <label for="usuario">Matrícula o Correo Institucional:</label>
+                        <input type="text" id="usuario" placeholder="ej. alumno@Jerome.Bruner" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Contraseña:</label>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" class="btn primary btn-block">Ingresar al Sistema</button>
+                </form>
+
+                <div class="login-divider"><span>O</span></div>
+
+                <div class="login-extra">
+                    <a href="reportar.html" class="btn secondary btn-block"> Continuar como Anónimo</a>
+                </div>
+            </section>
+
+            <section class="localhost-box">
+                <p>Link: <a id="localhostLink" href="https://6b1663ffb56e8d31f3bb9801--gilded-cactus-156c10.netlify.app/">https://6b1663ffb56e8d31f3bb9801--gilded-cactus-156c10.netlify.app/</a></p>
+                <div class="localhost-actions">
+                    <button type="button" id="btnCopiarLocalhost" class="btn secondary">Copiar link</button>
+                    <button type="button" class="btn info" data-abrir-escuela>Datos de la escuela</button>
+                </div>
+                <small id="msgCopiado" class="help-text"></small>
+            </section>
+        </main>
+    </div>
+
+    <div id="modalEscuela" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="esc-nombre">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="esc-nombre">Colegio Jerome Bruner</h3>
+                <button type="button" class="modal-close" data-cerrar-escuela aria-label="Cerrar">✕</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Clave CCT:</strong> <span id="esc-cct">15PPR0000X</span></p>
+                <p><strong>Dirección:</strong> <span id="esc-direccion">AV del rosal, cerrada de los tulipanes en San Bartolo Teoloyucan.</span></p>
+                <p><strong>Teléfono:</strong> <span id="esc-telefono">55 0000 0000</span></p>
+                <p><strong>Correo:</strong> <span id="esc-correo">contacto@jeromebruner.edu.mx</span></p>
+                <p><strong>Horario de atención:</strong> <span id="esc-horario">Lunes a Viernes, 07:00 - 15:00 hrs</span></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn primary" data-cerrar-escuela>Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Incidencias Escuela - Sistema de Gestión Escolar. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>

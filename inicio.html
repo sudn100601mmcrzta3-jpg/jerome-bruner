@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Incidencias Escuela</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="icono-ubicacion"></span>
+            <h1>Incidencias Escuela</h1>
+        </div>
+        <nav>
+            <a href="mapa.html">Mapa de Zonas</a>
+            <a href="consultar.html">Consultar</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="detalle.html">Estado</a>
+        </nav>
+        <a href="index.html" class="user-icon" title="Cerrar sesión">👤</a>
+    </header>
+
+    <div class="main-container">
+        <aside>
+            <h3>Accesos Rápidos</h3>
+            <ul>
+                <li><a href="reportar.html"> Registrar Incidencia</a></li>
+                <li><a href="consultar.html"> Consultar Incidencias</a></li>
+                <li><a href="mapa.html"> Ver Mapa de Zonas</a></li>
+                <li><a href="#" data-abrir-escuela> Datos de la Escuela</a></li>
+                <li><a href="index.html"> Cerrar Sesión</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <div class="hero">
+                <h2>Reporta incidencias cerca de tu escuela</h2>
+                <p>Juntos podemos hacer un entorno más seguro y agradable para toda la comunidad Jerome Bruner.</p>
+                <div class="hero-buttons">
+                    <a href="mapa.html" class="btn primary"> Ver Mapa de Zonas</a>
+                    <a href="reportar.html" class="btn secondary"> Registrar Incidencia</a>
+                    <a href="consultar.html" class="btn info"> Consultar Incidencias</a>
+                    <button type="button" class="btn secondary" data-abrir-escuela>Datos de la escuela</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="modalEscuela" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="esc-nombre">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="esc-nombre">Colegio Jerome Bruner</h3>
+                <button type="button" class="modal-close" data-cerrar-escuela aria-label="Cerrar">✕</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Clave CCT:</strong> <span id="esc-cct">15PPR0000X</span></p>
+                <p><strong>Dirección:</strong> <span id="esc-direccion">Av. Principal s/n, Cuautitlán, Estado de México</span></p>
+                <p><strong>Teléfono:</strong> <span id="esc-telefono">55 0000 0000</span></p>
+                <p><strong>Correo:</strong> <span id="esc-correo">contacto@jeromebruner.edu.mx</span></p>
+                <p><strong>Horario de atención:</strong> <span id="esc-horario">Lunes a Viernes, 07:00 - 15:00 hrs</span></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn primary" data-cerrar-escuela>Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Incidencias Escuela - Sistema de Gestión Escolar. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>

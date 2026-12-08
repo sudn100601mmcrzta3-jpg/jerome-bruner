@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Zonas - Incidencias Escuela</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="icono-ubicacion"></span>
+            <h1>Incidencias Escuela</h1>
+        </div>
+        <nav>
+            <a href="index.html">Volver al inicio</a>
+            <a href="mapa.html">Mapa de Zonas</a>
+            <a href="consultar.html">Consultar</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="detalle.html">Estado</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <aside>
+            <h3>Filtros de Zona</h3>
+            <div class="filter-box">
+                <label for="filtro-zona">Zona:</label>
+                <select id="filtro-zona">
+                    <option value="todos">Todas las zonas</option>
+                    <option value="edificio-a">Edificio A</option>
+                    <option value="edificio-b">Edificio B</option>
+                    <option value="baños">Baños</option>
+                </select>
+            </div>
+            <hr>
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="reportar.html"> Registrar Incidencia</a></li>
+                <li><a href="consultar.html"> Consultar Listado</a></li>
+                <li><a href="#" data-abrir-escuela> Datos de la Escuela</a></li>
+                <li><a href="index.html"> Cerrar Sesión</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h2>Mapa de Zonas de Incidencia</h2>
+            <p class="section-desc">Visualiza las zonas geográficas del plantel con reportes activos.</p>
+
+            <div id="mapZonesContainer" class="map-zones-container">
+                <div class="zone-card alert">
+                    <h3>Edificio B / Comedor</h3>
+                    <p>Estado: Alta concentración</p>
+                    <span>2 Reportes (Techo dañado, Ventana rota)</span>
+                </div>
+                <div class="zone-card warning">
+                    <h3>Baños</h3>
+                    <p>Estado: Moderado</p>
+                    <span>1 Reporte (Fuga de agua)</span>
+                </div>
+                <div class="zone-card success">
+                    <h3>Edificio A / Salones</h3>
+                    <p>Estado: Sin incidencias activas</p>
+                    <span>Área segura</span>
+                </div>
+            </div>
+            <a href="consultar.html" class="btn primary">Ver listado detallado</a>
+        </main>
+    </div>
+
+    <div id="modalEscuela" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="esc-nombre">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="esc-nombre">Colegio Jerome Bruner</h3>
+                <button type="button" class="modal-close" data-cerrar-escuela aria-label="Cerrar">✕</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Clave CCT:</strong> <span id="esc-cct">15PPR0000X</span></p>
+                <p><strong>Dirección:</strong> <span id="esc-direccion">Av. Principal s/n, Cuautitlán, Estado de México</span></p>
+                <p><strong>Teléfono:</strong> <span id="esc-telefono">55 0000 0000</span></p>
+                <p><strong>Correo:</strong> <span id="esc-correo">contacto@jeromebruner.edu.mx</span></p>
+                <p><strong>Horario de atención:</strong> <span id="esc-horario">Lunes a Viernes, 07:00 - 15:00 hrs</span></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn primary" data-cerrar-escuela>Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Incidencias Escuela - Sistema de Gestión Escolar. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
